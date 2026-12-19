@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>James Argüello — Portafolio de Ingeniería en Sistemas</title>
+  <meta name="description" content="Portafolio profesional de James Rafael Argüello Cabrera, estudiante de Ingeniería en Sistemas de la Información (PUCE Quito). Microservicios NestJS, gRPC, GraphQL, Flutter, Kotlin e Infraestructura TI." />
+  <meta property="og:title" content="James Argüello — Portafolio de Ingeniería en Sistemas" />
+  <meta property="og:description" content="Proyectos destacados: Hábitat EC (microservicios), Bocadoo (app móvil dual cliente/POS), SecuTag (ganador SONDA Tech Challenge 2026) y más." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Glow -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--primary" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--secondary" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="brand" aria-label="Inicio — James Argüello">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__text">james<span class="brand__accent">.dev</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#proyectos" class="nav-link" data-i18n="nav.projects">Proyectos</a>
+        <a href="#repositorios" class="nav-link" data-i18n="nav.repos">GitHub</a>
+        <a href="#stack" class="nav-link" data-i18n="nav.stack">Stack</a>
+        <a href="#trayectoria" class="nav-link" data-i18n="nav.experience">Trayectoria</a>
+        <a href="#contacto" class="nav-link" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <button class="icon-btn lang-btn" id="langToggle" type="button" aria-label="Cambiar idioma" title="Español / English">
+          <span class="lang-btn__label">ES</span>
+        </button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="#contacto" class="btn btn--sm btn--primary nav-cta" data-i18n="nav.hire">Hablemos</a>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#proyectos" class="mobile-menu__link" data-i18n="nav.projects">Proyectos</a>
+      <a href="#repositorios" class="mobile-menu__link" data-i18n="nav.repos">GitHub</a>
+      <a href="#stack" class="mobile-menu__link" data-i18n="nav.stack">Stack</a>
+      <a href="#trayectoria" class="mobile-menu__link" data-i18n="nav.experience">Trayectoria</a>
+      <a href="#contacto" class="mobile-menu__link" data-i18n="nav.contact">Contacto</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="status-pill reveal">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">Disponible para pasantías y proyectos · Quito, Ecuador</span>
+          </div>
+
+          <h1 class="hero__title reveal">
+            James Rafael<br />
+            <span class="text-gradient">Argüello Cabrera</span>
+          </h1>
+
+          <p class="hero__subtitle reveal" data-i18n="hero.subtitle">
+            Estudiante de <strong>Ingeniería en Sistemas de la Información (PUCE Quito)</strong>, ganador del <strong>SONDA Tech Challenge 2026</strong> y desarrollador enfocado en arquitecturas distribuidas, APIs/microservicios (NestJS, gRPC, GraphQL), apps móviles y gestión de infraestructura TI.
+          </p>
+
+          <div class="hero__actions reveal">
+            <a href="#proyectos" class="btn btn--primary">
+              <span data-i18n="hero.ctaProjects">Explorar proyectos</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="https://github.com/JArguelloC" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/james-arguello-197159373" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+
+          <div class="hero__meta reveal">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Quito, Pichincha, Ecuador
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span data-i18n="hero.edu">PUCE Sede Quito · 6.º semestre concluido</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="portrait-card">
+            <div class="portrait-card__frame">
+              <img src="assets/profile/james-arguello.jpg" alt="Retrato profesional de James Rafael Argüello Cabrera" width="720" height="718" />
+            </div>
+            <div class="floating-badge floating-badge--top">
+              <span class="floating-badge__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              </span>
+              <div>
+                <div class="floating-badge__title">1.er Lugar · SONDA</div>
+                <div class="floating-badge__sub" data-i18n="hero.badgeSonda">Tech Challenge 2026</div>
+              </div>
+            </div>
+            <div class="floating-badge floating-badge--bottom">
+              <span class="floating-badge__icon floating-badge__icon--blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+              <div>
+                <div class="floating-badge__title">@JArguelloC</div>
+                <div class="floating-badge__sub" data-i18n="hero.badgeRepos">16 repositorios públicos</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proof Metrics Strip -->
+    <section class="metrics" aria-label="Indicadores destacados">
+      <div class="container metrics__grid">
+        <div class="metric reveal">
+          <div class="metric__value">16<span class="metric__accent">+</span></div>
+          <div class="metric__label" data-i18n="metrics.repos">Repositorios públicos en GitHub</div>
+        </div>
+        <div class="metric reveal">
+          <div class="metric__value">5</div>
+          <div class="metric__label" data-i18n="metrics.ms">Microservicios en Hábitat EC</div>
+        </div>
+        <div class="metric reveal">
+          <div class="metric__value">κ = 1.0</div>
+          <div class="metric__label" data-i18n="metrics.qa">QA Cohen's Kappa (N=32) en Hábitat EC</div>
+        </div>
+        <div class="metric reveal">
+          <div class="metric__value">4<span class="metric__muted">/4</span></div>
+          <div class="metric__label" data-i18n="metrics.eval">Evaluación institucional COSEDE</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Case Studies -->
+    <section class="section" id="proyectos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="featured.eyebrow">Casos de Estudio · Evidencia Visual</span>
+          <h2 class="section-title" data-i18n="featured.title">Proyectos Principales</h2>
+          <p class="section-desc" data-i18n="featured.desc">
+            Plataformas completas con capturas reales de producción y prototipos funcionales que evidencian arquitectura de software, diseño de interfaces y rigor técnico.
+          </p>
+        </div>
+
+        <!-- Case Study 1: Hábitat EC -->
+        <article class="case-card case-card--habitat reveal" id="habitat">
+          <div class="case-card__header">
+            <div class="case-card__title-group">
+              <div class="case-card__index">
+                <span>01</span>
+                <span class="pill pill--emerald" data-i18n="habitat.type">Ecosistema Distribuido · Full-Stack</span>
+                <span class="pill pill--subtle">NODE_ALO_HAB</span>
+              </div>
+              <h3 class="case-card__title">Hábitat EC</h3>
+              <p class="case-card__lead" data-i18n="habitat.lead">
+                Marketplace de eco-lodges y alojamientos sostenibles en Ecuador con arquitectura multiparadigma (REST, GraphQL BFF, gRPC/Protobuf y SOA), control de concurrencia mediante Holds de 15 min, liquidación automática 85%/15% y mensajería asíncrona con RabbitMQ.
+              </p>
+            </div>
+            <div class="case-card__cta-row">
+              <a href="https://habitat-ec.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                <span data-i18n="btn.liveDemo">Demo en vivo</span>
+              </a>
+              <a href="https://github.com/JArguelloC/habitat-ec" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span data-i18n="btn.mainRepo">Repo principal</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Browser Mockup Gallery (4 real screenshots) -->
+          <div class="habitat-showcase">
+            <div class="browser-frame">
+              <div class="browser-frame__bar">
+                <div class="browser-frame__dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="browser-frame__url">
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  <span id="habitatUrlBar">habitat-ec.vercel.app</span>
+                </div>
+                <button class="browser-frame__zoom" id="habitatZoomBtn" type="button" aria-label="Ampliar captura">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                  <span data-i18n="btn.zoom">Ampliar</span>
+                </button>
+              </div>
+              <div class="browser-frame__viewport" id="habitatStage" role="button" tabindex="0" aria-label="Ver captura de Hábitat EC en pantalla completa">
+                <img id="habitatMainImg" src="assets/habitat/01-hero-buscador.jpg" alt="Hábitat EC — Portada y buscador de alojamientos sostenibles" />
+              </div>
+            </div>
+
+            <div class="habitat-thumbs" role="tablist" aria-label="Capturas de Hábitat EC">
+              <button class="thumb is-active" type="button" role="tab" aria-selected="true" data-habitat-idx="0">
+                <img src="assets/habitat/01-hero-buscador.jpg" alt="Miniatura portada Hábitat EC" />
+                <span data-i18n="habitat.cap1">1. Hero &amp; Buscador</span>
+              </button>
+              <button class="thumb" type="button" role="tab" aria-selected="false" data-habitat-idx="1">
+                <img src="assets/habitat/02-catalogo-alojamientos.jpg" alt="Miniatura catálogo de alojamientos" />
+                <span data-i18n="habitat.cap2">2. Catálogo Verificado</span>
+              </button>
+              <button class="thumb" type="button" role="tab" aria-selected="false" data-habitat-idx="2">
+                <img src="assets/habitat/03-detalle-galeria.jpg" alt="Miniatura detalle y galería" />
+                <span data-i18n="habitat.cap3">3. Detalle &amp; Galería</span>
+              </button>
+              <button class="thumb" type="button" role="tab" aria-selected="false" data-habitat-idx="3">
+                <img src="assets/habitat/04-reserva-hold-15min.png" alt="Miniatura reserva con Hold de 15 min" />
+                <span data-i18n="habitat.cap4">4. Hold 15 min &amp; Cotización</span>
+              </button>
+            </div>
+            <p class="stage-caption" id="habitatCaption" data-i18n="habitat.desc1">
+              Portada principal con buscador por destino, fechas de check-in/check-out y número de huéspedes.
+            </p>
+          </div>
+
+          <!-- Architecture Microservices Grid (all 5 real GitHub repos) -->
+          <div class="arch-panel">
+            <div class="arch-panel__head">
+              <h4 class="arch-panel__title" data-i18n="habitat.archTitle">Arquitectura de Microservicios &amp; Repositorios</h4>
+              <span class="arch-panel__meta">PostgreSQL 16 (Neon) · PostGIS · 5FN · RabbitMQ · CI/CD</span>
+            </div>
+            <div class="arch-grid">
+              <a href="https://github.com/JArguelloC/habitat-api-gateway" target="_blank" rel="noopener noreferrer" class="arch-node">
+                <span class="arch-node__tag">API Gateway / ESB</span>
+                <strong>habitat-api-gateway</strong>
+                <p data-i18n="habitat.gw">Enrutamiento /api/v1, /api/v2 B2B (OAuth2/JWT + API Key), /graphql y X-Correlation-ID.</p>
+              </a>
+              <a href="https://github.com/JArguelloC/habitat-ms-catalog" target="_blank" rel="noopener noreferrer" class="arch-node">
+                <span class="arch-node__tag arch-node__tag--purple">GraphQL + REST</span>
+                <strong>habitat-ms-catalog</strong>
+                <p data-i18n="habitat.cat">Catálogo, búsqueda georreferenciada PostGIS, esquema BFF y matriz 5FN.</p>
+              </a>
+              <a href="https://github.com/JArguelloC/habitat-ms-orders" target="_blank" rel="noopener noreferrer" class="arch-node">
+                <span class="arch-node__tag arch-node__tag--blue">gRPC + Protobuf</span>
+                <strong>habitat-ms-orders</strong>
+                <p data-i18n="habitat.ord">Holds (15 min B2C / 30 min B2B), bloqueo pesimista FOR UPDATE y Sagas.</p>
+              </a>
+              <a href="https://github.com/JArguelloC/habitat-ms-payments-soa" target="_blank" rel="noopener noreferrer" class="arch-node">
+                <span class="arch-node__tag arch-node__tag--amber">SOA + RabbitMQ</span>
+                <strong>habitat-ms-payments-soa</strong>
+                <p data-i18n="habitat.pay">Liquidación 85%/15%, clientes idempotentes y Transactional Outbox (CloudAMQP).</p>
+              </a>
+            </div>
+          </div>
+
+          <div class="tag-list">
+            <span class="tag">NestJS 12</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">React 19</span>
+            <span class="tag">React Native / Expo</span>
+            <span class="tag">PostgreSQL 16 + PostGIS</span>
+            <span class="tag">GraphQL</span>
+            <span class="tag">gRPC / Protobuf</span>
+            <span class="tag">RabbitMQ</span>
+            <span class="tag">HATEOAS L3 &amp; RFC 7807</span>
+            <span class="tag">SSE Realtime</span>
+            <span class="tag">GitHub Actions CI/CD</span>
+          </div>
+        </article>
+
+        <!-- Case Study 2: Bocadoo -->
+        <article class="case-card case-card--bocadoo reveal" id="bocadoo">
+          <div class="bocadoo-grid">
+            <div class="bocadoo-info">
+              <div class="case-card__index">
+                <span>02</span>
+                <span class="pill pill--purple" data-i18n="bocadoo.type">App Móvil · Dual-Role</span>
+                <span class="pill pill--subtle" data-i18n="bocadoo.repo">Producto propio · Repo privado</span>
+              </div>
+              <h3 class="case-card__title">Bocadoo</h3>
+              <p class="case-card__lead" data-i18n="bocadoo.lead">
+                Aplicación móvil que digitaliza los planes de almuerzo recurrentes en restaurantes locales: combina una experiencia ágil de billetera QR para comensales con un sistema completo de gestión de menú diario, suscripciones, equipo de cajeros y Caja/POS para dueños.
+              </p>
+
+              <div class="feature-list">
+                <div class="feature-item">
+                  <div class="feature-item__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v3M14 20h6"/></svg>
+                  </div>
+                  <div>
+                    <strong data-i18n="bocadoo.f1Title">Billetera QR reactiva</strong>
+                    <p data-i18n="bocadoo.f1Desc">El pase QR se activa automáticamente cuando el restaurante publica el menú del día y muestra almuerzos restantes.</p>
+                  </div>
+                </div>
+                <div class="feature-item">
+                  <div class="feature-item__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  </div>
+                  <div>
+                    <strong data-i18n="bocadoo.f2Title">Planes cercanos &amp; pedido grupal</strong>
+                    <p data-i18n="bocadoo.f2Desc">Búsqueda geolocalizada por distancia, planes semanales/quincenales/mensuales y modo oscuro/claro/sistema.</p>
+                  </div>
+                </div>
+                <div class="feature-item">
+                  <div class="feature-item__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 15h0M2 9.5h20"/></svg>
+                  </div>
+                  <div>
+                    <strong data-i18n="bocadoo.f3Title">Caja, POS y cuadre diario</strong>
+                    <p data-i18n="bocadoo.f3Desc">Escáner QR, cobro suelto (POS), venta de planes, ofertas flash y resumen de movimientos del turno.</p>
+                  </div>
+                </div>
+                <div class="feature-item">
+                  <div class="feature-item__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  </div>
+                  <div>
+                    <strong data-i18n="bocadoo.f4Title">Roles Equipo / Cajeros (RBAC)</strong>
+                    <p data-i18n="bocadoo.f4Desc">El dueño administra menú, reportes, opiniones, migración de cartulinas físicas y cuentas de cajero restringidas.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tag-list">
+                <span class="tag">Flutter</span>
+                <span class="tag">Mobile UX</span>
+                <span class="tag">QR Pass Wallet</span>
+                <span class="tag">Geolocalización</span>
+                <span class="tag">POS / Caja</span>
+                <span class="tag">RBAC (Dueño / Cajero)</span>
+                <span class="tag">Tema Claro / Oscuro</span>
+              </div>
+
+              <div class="bocadoo-note">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                <span data-i18n="bocadoo.note">Usa los controles del dispositivo para recorrer las 7 capturas reales (3 de Comensal y 4 de Restaurante / POS). Haz clic en la pantalla para ampliar.</span>
+              </div>
+            </div>
+
+            <!-- Interactive Smartphone Showcase (7 real screenshots) -->
+            <div class="phone-showcase">
+              <div class="role-tabs" role="tablist" aria-label="Filtrar capturas de Bocadoo">
+                <button class="role-tab is-active" type="button" data-bocadoo-filter="all" data-i18n="bocadoo.tabAll">Todas (7)</button>
+                <button class="role-tab" type="button" data-bocadoo-filter="cliente" data-i18n="bocadoo.tabClient">Comensal (3)</button>
+                <button class="role-tab" type="button" data-bocadoo-filter="dueno" data-i18n="bocadoo.tabOwner">Restaurante (4)</button>
+              </div>
+
+              <div class="phone-carousel">
+                <button class="carousel-btn" id="bocadooPrev" type="button" aria-label="Captura anterior">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+
+                <div class="phone-frame" id="bocadooStage" role="button" tabindex="0" aria-label="Ver captura de Bocadoo en pantalla completa">
+                  <div class="phone-frame__notch" aria-hidden="true"></div>
+                  <img id="bocadooMainImg" src="assets/bocadoo/01-planes-almuerzo.jpg" alt="Bocadoo — Planes de almuerzo" />
+                </div>
+
+                <button class="carousel-btn" id="bocadooNext" type="button" aria-label="Siguiente captura">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+              </div>
+
+              <div class="phone-meta">
+                <span class="pill pill--purple-soft" id="bocadooRoleBadge">Vista Comensal</span>
+                <div class="phone-meta__title" id="bocadooScreenTitle">Planes de almuerzo</div>
+                <p class="phone-meta__desc" id="bocadooScreenDesc">Plan activo con progreso de almuerzos restantes, buscador, top restaurantes y distancia geolocalizada.</p>
+                <div class="phone-dots" id="bocadooDots" aria-label="Selector de capturas"></div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- More GitHub Projects & Awards -->
+    <section class="section section--alt" id="repositorios">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="repos.eyebrow">GitHub · @JArguelloC</span>
+          <h2 class="section-title" data-i18n="repos.title">Más Proyectos y Repositorios</h2>
+          <p class="section-desc" data-i18n="repos.desc">
+            Selección curada de microservicios, aplicaciones móviles en Kotlin, sitios web desplegados y logros en competencias tecnológicas.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filtrar proyectos por categoría">
+          <button class="filter-pill is-active" type="button" data-filter="all">
+            <span data-i18n="filter.all">Todos</span> <span class="filter-count">8</span>
+          </button>
+          <button class="filter-pill" type="button" data-filter="backend">
+            <span data-i18n="filter.backend">Backend &amp; APIs</span> <span class="filter-count">2</span>
+          </button>
+          <button class="filter-pill" type="button" data-filter="mobile">
+            <span data-i18n="filter.mobile">Mobile (Kotlin)</span> <span class="filter-count">2</span>
+          </button>
+          <button class="filter-pill" type="button" data-filter="web">
+            <span data-i18n="filter.web">Web &amp; UI</span> <span class="filter-count">2</span>
+          </button>
+          <button class="filter-pill" type="button" data-filter="awards">
+            <span data-i18n="filter.awards">Logros &amp; Python</span> <span class="filter-count">2</span>
+          </button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- SecuTag (Award) -->
+          <article class="repo-card repo-card--featured reveal" data-category="awards">
+            <div class="repo-card__top">
+              <span class="pill pill--amber">🏆 1.er Lugar · SONDA</span>
+              <span class="repo-card__date">Nov 2026</span>
+            </div>
+            <h3 class="repo-card__title">SecuTag — SafeCity</h3>
+            <p class="repo-card__desc" data-i18n="proj.secutag">
+              Proyecto ganador del primer lugar en el SONDA Tech Challenge (SafeCity) junto al Equipo Colmena Azul, orientado a soluciones tecnológicas urbanas y de seguridad ciudadana.
+            </p>
+            <div class="repo-card__tags">
+              <span class="tag tag--sm">SafeCity</span>
+              <span class="tag tag--sm">Innovación Urbana</span>
+              <span class="tag tag--sm">Equipo Colmena Azul</span>
+            </div>
+            <div class="repo-card__footer">
+              <span class="repo-card__meta-label" data-i18n="proj.awardLabel">Reconocimiento oficial</span>
+            </div>
+          </article>
+
+          <!-- nestjs-productos-grpc -->
+          <article class="repo-card reveal" data-category="backend">
+            <div class="repo-card__top">
+              <span class="lang-badge"><span class="lang-dot lang-dot--ts"></span>TypeScript</span>
+              <span class="repo-card__date">Sep 2026</span>
+            </div>
+            <h3 class="repo-card__title">nestjs-productos-grpc</h3>
+            <p class="repo-card__desc" data-i18n="proj.grpc">
+              Microservicio gRPC en NestJS con cliente de prueba en Node.js puro. Implementa llamadas unarias, manejo de excepciones RPC y server streaming con filtros mediante Protocol Buffers.
+            </p>
+            <div class="repo-card__tags">
+              <span class="tag tag--sm">NestJS</span>
+              <span class="tag tag--sm">gRPC</span>
+              <span class="tag tag--sm">Protocol Buffers</span>
+              <span class="tag tag--sm">Streaming</span>
+            </div>
+            <div class="repo-card__footer">
+              <a href="https://github.com/JArguelloC/nestjs-productos-grpc" target="_blank" rel="noopener noreferrer" class="repo-link">
+                <span data-i18n="btn.viewCode">Ver código</span> →
+              </a>
+            </div>
+          </article>
+
+          <!-- nestjs-productos-api -->
+          <article class="repo-card reveal" data-category="backend">
+            <div class="repo-card__top">
+              <span class="lang-badge"><span class="lang-dot lang-dot--ts"></span>TypeScript</span>
+              <span class="repo-card__date">Oct 2026</span>
+            </div>
+            <h3 class="repo-card__title">nestjs-productos-api</h3>
+            <p class="repo-card__desc" data-i18n="proj.api">
+              API REST modular desarrollada con NestJS y TypeScript para la gestión de productos, aplicando arquitectura limpia por módulos, controladores y servicios.
+            </p>
+            <div class="repo-card__tags">
+              <span class="tag tag--sm">NestJS</span>
+              <span class="tag tag--sm">REST API</span>
+              <span class="tag tag--sm">Node.js</span>
+            </div>
+            <div class="repo-card__footer">
+              <a href="https://github.com/JArguelloC/nestjs-productos-api" target="_blank" rel="noopener noreferrer" class="repo-link">
+                <span data-i18n="btn.viewCode">Ver código</span> →
+              </a>
+            </div>
+          </article>
+
+          <!-- Groove (lively-fermi) -->
+          <article class="repo-card reveal" data-category="web">
+            <div class="repo-card__top">
+              <span class="lang-badge"><span class="lang-dot lang-dot--ts"></span>TypeScript</span>
+              <span class="repo-card__date">Jun 2026</span>
+            </div>
+            <h3 class="repo-card__title">Groove · lively-fermi</h3>
+            <p class="repo-card__desc" data-i18n="proj.groove">
+              Sitio web editorial de música y noticias construido en TypeScript y desplegado en producción en Vercel.
+            </p>
+            <div class="repo-card__tags">
+              <span class="tag tag--sm">TypeScript</span>
+              <span class="tag tag--sm">Web Editorial</span>
+              <span class="tag tag--sm">Vercel</span>
+            </div>
+            <div class="repo-card__footer">
+              <a href="https://grove-music77.vercel.app" target="_blank" rel="noopener noreferrer" class="repo-link repo-link--accent">
+                <span data-i18n="btn.liveDemo">Demo en vivo</span> ↗
+              </a>
+              <a href="https://github.com/JArguelloC/lively-fermi" target="_blank" rel="noopener noreferrer" class="repo-link">
+                GitHub →
+              </a>
+            </div>
+          </article>
+
+          <!-- SafePass2026 -->
+          <article class="repo-card reveal" data-category="mobile">
+            <div class="repo-card__top">
+              <span class="lang-badge"><span class="lang-dot lang-dot--kt"></span>Kotlin</span>
+              <span class="repo-card__date">Oct 2026</span>
+            </div>
+            <h3 class="repo-card__title">SafePass2026</h3>
+            <p class="repo-card__desc" data-i18n="proj.safepass">
+              Aplicación Android desarrollada en Kotlin como parte del ciclo de desarrollo móvil nativo (6.º semestre, Ingeniería en Sistemas — PUCE).
+            </p>
+            <div class="repo-card__tags">
+              <span class="tag tag--sm">Kotlin</span>
+              <span class="tag tag--sm">Android</span>
+              <span class="tag tag--sm">Mobile</span>
+            </div>
+            <div class="repo-card__footer">
+              <a href="https://github.com/JArguelloC/SafePass2026" target="_blank" rel="noopener noreferrer" class="repo-link">
+                <span data-i18n="btn.viewCode">Ver código</span> →
+              </a>
+            </div>
+          </article>
+
+          <!-- Android Persistence / Mobile Labs Suite -->
+          <article class="repo-card reveal" data-category="mobile">
+            <div class="repo-card__top">
+              <span class="lang-badge"><span class="lang-dot lang-dot--kt"></span>Kotlin</span>
+              <span class="repo-card__date">Oct 2026</span>
+            </div>
+            <h3 class="repo-card__title">Borrador-de-Perfi &amp; Labs Móvil</h3>
+            <p class="repo-card__desc" data-i18n="proj.mobileLabs">
+              Persistencia de estado ante rotación y cierre de app usando APIs recomendadas por Google 2026, junto con prácticas y exámenes de Programación Móvil (Laboratorio-2.3, Examen RdA2 Grupo 4).
+            </p>
+            <div class="repo-card__tags">
+              <span class="tag tag--sm">Kotlin</span>
+              <span class="tag tag--sm">Estado UI</span>
+              <span class="tag tag--sm">Google APIs 2026</span>
+            </div>
+            <div class="repo-card__footer">
+              <a href="https://github.com/JArguelloC/Borrador-de-Perfi" target="_blank" rel="noopener noreferrer" class="repo-link">
+                Borrador →
+              </a>
+              <a href="https://github.com/JArguelloC/Laboratorio-2.3" target="_blank" rel="noopener noreferrer" class="repo-link">
+                Lab 2.3 →
+              </a>
+              <a href="https://github.com/JArguelloC/Examen_Practico_RdA2_Grupo4" target="_blank" rel="noopener noreferrer" class="repo-link">
+                RdA2 →
+              </a>
+            </div>
+          </article>
+
+          <!-- inspo-palette-creation -->
+          <article class="repo-card reveal" data-category="web">
+            <div class="repo-card__top">
+              <span class="lang-badge"><span class="lang-dot lang-dot--ts"></span>TypeScript</span>
+              <span class="repo-card__date">Oct 2026</span>
+            </div>
+            <h3 class="repo-card__title">inspo-palette-creation</h3>
+            <p class="repo-card__desc" data-i18n="proj.inspo">
+              Exploración y prototipado web moderno en TypeScript enfocado en sistemas de color, identidad visual y diseño de interfaces.
+            </p>
+            <div class="repo-card__tags">
+              <span class="tag tag--sm">TypeScript</span>
+              <span class="tag tag--sm">UI Design</span>
+              <span class="tag tag--sm">Design Tokens</span>
+            </div>
+            <div class="repo-card__footer">
+              <a href="https://github.com/JArguelloC/inspo-palette-creation" target="_blank" rel="noopener noreferrer" class="repo-link">
+                <span data-i18n="btn.viewCode">Ver código</span> →
+              </a>
+            </div>
+          </article>
+
+          <!-- Cuaderno-Programacion -->
+          <article class="repo-card reveal" data-category="awards">
+            <div class="repo-card__top">
+              <span class="lang-badge"><span class="lang-dot lang-dot--py"></span>Python / Jupyter</span>
+              <span class="repo-card__date">2024</span>
+            </div>
+            <h3 class="repo-card__title">Cuaderno-Programacion</h3>
+            <p class="repo-card__desc" data-i18n="proj.python">
+              Colección organizada por semanas de ejercicios y algoritmos en Python desarrollados en Jupyter Notebook y Google Colab (PUCE, 2.º semestre).
+            </p>
+            <div class="repo-card__tags">
+              <span class="tag tag--sm">Python</span>
+              <span class="tag tag--sm">Jupyter Notebook</span>
+              <span class="tag tag--sm">Algoritmos</span>
+            </div>
+            <div class="repo-card__footer">
+              <a href="https://github.com/JArguelloC/Cuaderno-Programacion" target="_blank" rel="noopener noreferrer" class="repo-link">
+                <span data-i18n="btn.viewCode">Ver código</span> →
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="center-cta reveal">
+          <a href="https://github.com/JArguelloC?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">
+            <span data-i18n="repos.seeAll">Ver los 16 repositorios públicos en GitHub</span>
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Stack -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="stack.eyebrow">Capacidades Técnicas</span>
+          <h2 class="section-title" data-i18n="stack.title">Stack &amp; Herramientas</h2>
+          <p class="section-desc" data-i18n="stack.desc">
+            Combinación de desarrollo de software distribuido, construcción de apps móviles y experiencia real en infraestructura y soporte de TI.
+          </p>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card reveal">
+            <div class="stack-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+            </div>
+            <h3 data-i18n="stack.c1Title">Backend &amp; Arquitectura</h3>
+            <p data-i18n="stack.c1Desc">Microservicios multiparadigma, contratos estrictos e interoperabilidad B2B.</p>
+            <div class="stack-tags">
+              <span>NestJS</span><span>TypeScript</span><span>Node.js</span><span>REST / OpenAPI</span><span>GraphQL</span><span>gRPC / Protobuf</span><span>SOA</span><span>API Gateway</span><span>HATEOAS</span>
+            </div>
+          </div>
+
+          <div class="stack-card reveal">
+            <div class="stack-card__icon stack-card__icon--blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+            <h3 data-i18n="stack.c2Title">Datos, Mensajería &amp; Cloud</h3>
+            <p data-i18n="stack.c2Desc">Persistencia normalizada, eventos asíncronos y despliegues automatizados.</p>
+            <div class="stack-tags">
+              <span>PostgreSQL 16</span><span>PostGIS</span><span>5FN</span><span>TypeORM</span><span>Neon DB</span><span>RabbitMQ</span><span>CloudAMQP</span><span>GitHub Actions</span><span>Vercel</span>
+            </div>
+          </div>
+
+          <div class="stack-card reveal">
+            <div class="stack-card__icon stack-card__icon--purple" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+            <h3 data-i18n="stack.c3Title">Mobile &amp; Frontend</h3>
+            <p data-i18n="stack.c3Desc">Experiencias responsivas web y móviles enfocadas en claridad y rendimiento.</p>
+            <div class="stack-tags">
+              <span>Flutter</span><span>Kotlin</span><span>Android</span><span>React 19</span><span>React Native / Expo</span><span>HTML5 / CSS3</span><span>JavaScript</span><span>Python</span>
+            </div>
+          </div>
+
+          <div class="stack-card reveal">
+            <div class="stack-card__icon stack-card__icon--amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 data-i18n="stack.c4Title">Infraestructura &amp; TI</h3>
+            <p data-i18n="stack.c4Desc">Experiencia real en instituciones públicas con foco en orden operativo y trazabilidad.</p>
+            <div class="stack-tags">
+              <span>Windows 11</span><span>Linux</span><span>Active Directory</span><span>Controles CIS</span><span>Mesa de servicios</span><span>SLA &amp; Tickets</span><span>Memorias técnicas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience, Recognition & Education -->
+    <section class="section section--alt" id="trayectoria">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="exp.eyebrow">Experiencia &amp; Formación</span>
+          <h2 class="section-title" data-i18n="exp.title">Trayectoria</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-marker timeline-marker--amber" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="pill pill--amber" data-i18n="exp.awardPill">Premio · 1.er Lugar</span>
+                  <h3 data-i18n="exp.sondaTitle">Ganador — SONDA Tech Challenge (SafeCity)</h3>
+                  <div class="timeline-org">SONDA · Equipo Colmena Azul — Proyecto SecuTag</div>
+                </div>
+                <span class="timeline-date">Nov 2026</span>
+              </div>
+              <p data-i18n="exp.sondaDesc">
+                Primer lugar en el reto tecnológico organizado por SONDA, orientado a soluciones urbanas y de seguridad mediante tecnología aplicada.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3 data-i18n="exp.cosedeTitle">Pasante Preprofesional de TI (UTIC)</h3>
+                  <div class="timeline-org">COSEDE · Quito, Ecuador · 151 horas</div>
+                </div>
+                <span class="timeline-date">Jul 2025 – Sep 2025</span>
+              </div>
+              <ul class="timeline-list">
+                <li data-i18n="exp.cosede1">Soporte a funcionarios mediante mesa de servicios, asegurando registro claro, trazabilidad y cierre oportuno de solicitudes.</li>
+                <li data-i18n="exp.cosede2">Apoyo en la construcción del Informe de Cumplimiento de Controles CIS y elaboración de memorias técnicas de procesos de la UTIC.</li>
+                <li data-i18n="exp.cosede3">Mantenimientos preventivos a bienes tecnológicos y preparación de equipos institucionales.</li>
+                <li data-i18n="exp.cosede4">Evaluación institucional destacada <strong>(4/4)</strong> en Responsabilidad, Iniciativa, Eficiencia, Dedicación y Trabajo en Equipo.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3 data-i18n="exp.pgnTitle">Prácticas de Soporte Técnico</h3>
+                  <div class="timeline-org">Plataforma Gubernamental del Norte · Quito, Ecuador</div>
+                </div>
+                <span class="timeline-date">2025</span>
+              </div>
+              <ul class="timeline-list">
+                <li data-i18n="exp.pgn1">Resolución y seguimiento de tickets de soporte técnico para personal administrativo y operativo.</li>
+                <li data-i18n="exp.pgn2">Mantenimiento preventivo y correctivo de computadores de escritorio, laptops y periféricos.</li>
+                <li data-i18n="exp.pgn3">Redacción de memorias técnicas y reportes de intervención.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-marker timeline-marker--blue" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="pill pill--blue" data-i18n="exp.eduPill">Educación</span>
+                  <h3 data-i18n="exp.eduTitle">Ingeniería en Sistemas de la Información</h3>
+                  <div class="timeline-org">Pontificia Universidad Católica del Ecuador (PUCE Sede Quito)</div>
+                </div>
+                <span class="timeline-date" data-i18n="exp.eduDate">2023 – Actualidad</span>
+              </div>
+              <p data-i18n="exp.eduDesc">
+                6.º semestre concluido. Formación sólida en ingeniería de software, arquitecturas distribuidas, bases de datos relacionales (5FN), desarrollo móvil y gestión de TI. Idiomas: <strong>Español (Nativo)</strong> · <strong>Inglés (Técnico / Intermedio)</strong>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- References -->
+        <div class="refs-strip reveal">
+          <div class="refs-strip__label" data-i18n="refs.label">Referencias</div>
+          <div class="refs-grid">
+            <div class="ref-card">
+              <strong>Dra. Yasmina Vizuete</strong>
+              <span data-i18n="refs.r1">Tutora de Prácticas — COSEDE</span>
+            </div>
+            <div class="ref-card">
+              <strong>Mgtr. Damian Nicolalde</strong>
+              <span data-i18n="refs.r2">Tutor Académico — PUCE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-card__content">
+            <span class="section-eyebrow" data-i18n="contact.eyebrow">Contacto Directo</span>
+            <h2 class="contact-card__title" data-i18n="contact.title">¿Trabajamos juntos en tu próximo proyecto?</h2>
+            <p class="contact-card__desc" data-i18n="contact.desc">
+              Abierto a oportunidades de pasantías, roles junior en desarrollo backend/móvil, soporte e infraestructura TI, o colaboraciones técnicas.
+            </p>
+            <div class="contact-actions">
+              <a href="mailto:jamesarguello634@gmail.com" class="btn btn--primary">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <span data-i18n="contact.emailBtn">Enviar correo</span>
+              </a>
+              <a href="https://wa.me/593991730968" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-details">
+            <div class="contact-row">
+              <div>
+                <span class="contact-row__label" data-i18n="contact.emailLabel">Correo electrónico</span>
+                <a href="mailto:jamesarguello634@gmail.com" class="contact-row__value">jamesarguello634@gmail.com</a>
+              </div>
+              <button class="copy-btn" type="button" data-copy="jamesarguello634@gmail.com" aria-label="Copiar correo">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </button>
+            </div>
+            <div class="contact-row">
+              <div>
+                <span class="contact-row__label" data-i18n="contact.phoneLabel">Teléfono</span>
+                <a href="tel:+593991730968" class="contact-row__value">+593 99 173 0968</a>
+              </div>
+              <button class="copy-btn" type="button" data-copy="0991730968" aria-label="Copiar teléfono">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </button>
+            </div>
+            <div class="contact-row">
+              <div>
+                <span class="contact-row__label" data-i18n="contact.locLabel">Ubicación</span>
+                <span class="contact-row__value">Quito, Pichincha, Ecuador</span>
+              </div>
+            </div>
+            <div class="contact-socials">
+              <a href="https://github.com/JArguelloC" target="_blank" rel="noopener noreferrer" class="social-chip">GitHub (@JArguelloC) ↗</a>
+              <a href="https://www.linkedin.com/in/james-arguello-197159373" target="_blank" rel="noopener noreferrer" class="social-chip">LinkedIn ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© 2026 James Rafael Argüello Cabrera · PUCE Sede Quito</span>
+      <span class="footer__right" data-i18n="footer.built">Portafolio informativo · Hecho con HTML, CSS y JS puro</span>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox__backdrop" data-close-lightbox></div>
+    <div class="lightbox__dialog">
+      <div class="lightbox__bar">
+        <div>
+          <span class="lightbox__project" id="lightboxProject">Proyecto</span>
+          <h3 class="lightbox__title" id="lightboxTitle">Título de captura</h3>
+        </div>
+        <button class="icon-btn lightbox__close" type="button" data-close-lightbox aria-label="Cerrar vista ampliada">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="lightbox__stage">
+        <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" type="button" aria-label="Imagen anterior">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <img id="lightboxImg" src="" alt="" />
+        <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" type="button" aria-label="Siguiente imagen">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+      <div class="lightbox__footer">
+        <p id="lightboxDesc"></p>
+        <span class="lightbox__counter" id="lightboxCounter">1 / 4</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
